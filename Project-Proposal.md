@@ -5,14 +5,17 @@
 
 ## Problem Statement
 _What is the problem you are aiming to solve? Who are your target users?_
+
 As the use of technology grows, companies are modernizing quicker than ever. However, lower tech industries such as the automobile industry are struggling to modernize. Mavis Tire is one of many companies trying to update its user experience to increase customer satisfaction. Our target users are the millions of people who visit Mavis's website every year. We aim to give them a more understandable user experience. 
 
 ## Impact
 _Briefly explain how the project meets a real-world need._
+
 This project will be implemented by Mavis Tire and therefore seen by millions of people. This will reset the standard of online experiences in the automobile industry. 
 
 ## Prior Work
 _Include any existing solutions and explain how you plan on differentiating your product. You should have ~10 different sources. These can range from commercial/competitive solutions to research papers that inform some part of your product._
+
 There are many competitors that have similar websites to what Mavis hopes to accomplish. The competitors are listed below. 
 * Tire Rack
 * Discount Tire
@@ -24,10 +27,12 @@ Because the majority of competitors do not have an easily navigable user experie
 
 ## Proposed Solution
 _Briefly describe your proposed solution.  How does it work and what does it do?_
+
 While there is a lot of work to be done on the Mavis website, after reviewing Google Analytics and completing our own research we have decided the best place to start is the tire search experience. We want to have users be informed about the decisions they are making, but also not take up too much of their time. 
     
 ## Team
 _Who are your team members? Identify what skills each team member brings to the table as well as preferred work style (take charge, work alone, pair programming, etc)._
+
 * Emi Hayakawa - Designer
 * Carson Levine - Designer 
 * Emma Langfitt - Designer 
@@ -36,6 +41,7 @@ _Who are your team members? Identify what skills each team member brings to the 
     
 ## Strategy
 _Outline your development strategy with general feature milestones - identify minimum viable product features and optional stretch goals. Explain how you plan to test your product._
+
 We hope to have the following features completed for our minimal viable product by the end of the term:
 * Home Page
   * Tire Search (by car or wheel size) 
@@ -63,4 +69,5 @@ For development, we will stick to the DALI Schedule which means working on our d
 
 ## Implementation Challenges
 _What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives._
+
 Our main challenges is the scale of this project. There is so much for us to dive into and we need to make sure to stay on track while understanding the parter's thoughts. Communication will be key to accomplishing all of our goals.   
