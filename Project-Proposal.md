@@ -33,11 +33,11 @@ While there is a lot of work to be done on the Mavis website, after reviewing Go
 ## Team
 _Who are your team members? Identify what skills each team member brings to the table as well as preferred work style (take charge, work alone, pair programming, etc)._
 
-* Emi Hayakawa - Designer
-* Carson Levine - Designer 
-* Emma Langfitt - Designer 
-* Katrina Yu - Designer 
-* Morgan Sorbaro - Project Manager, CS Major
+* Emi Hayakawa - Designer (mainly UI, cooperative)
+* Carson Levine - Designer (UI/UX, take charge, collaborate )
+* Emma Langfitt - Designer (UI/UX, to-do list oriented, cooperative)
+* Katrina Yu - Designer (mainly UX, cooperative)
+* Morgan Sorbaro - Project Manager, (mainly CS, friendly)
     
 ## Strategy
 _Outline your development strategy with general feature milestones - identify minimum viable product features and optional stretch goals. Explain how you plan to test your product._
